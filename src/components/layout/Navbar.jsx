@@ -31,7 +31,7 @@ export default function Navbar() {
 
           <span className="leading-tight">
             <span className="block text-lg font-extrabold tracking-tight text-slate-900">
-              Avinash Kunnure<span className="text-indigo-600">.</span>
+              Avinash<span className="text-indigo-600">.</span>
             </span>
             <span className="text-xs font-medium text-slate-500">
               Software Engineer

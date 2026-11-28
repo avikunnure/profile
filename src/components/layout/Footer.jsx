@@ -35,10 +35,10 @@ export default function Footer() {
           <div className="lg:col-span-2">
             <a href="#home" className="inline-flex items-center gap-3">
               <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-linear-to-br from-indigo-500 to-fuchsia-500 text-lg font-black">
-                P
+                AK
               </span>
               <span className="text-xl font-extrabold tracking-tight">
-                Avinash Kunnure<span className="text-fuchsia-400">.</span>
+                Avinash<span className="text-fuchsia-400">.</span>
               </span>
             </a>
 
@@ -57,32 +57,15 @@ export default function Footer() {
 
             <div className="mt-7 flex items-center gap-3">
               <a
-                href="https://github.com/yourusername"
+                href="https://github.com/avikunnure"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="GitHub"
                 className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-slate-400 transition hover:border-indigo-400 hover:bg-indigo-500 hover:text-white"
               >
                 <Github size={18} />
-              </a>
-
-              <a
-                href="https://linkedin.com/in/yourusername"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="LinkedIn"
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-slate-400 transition hover:border-indigo-400 hover:bg-indigo-500 hover:text-white"
-              >
-                <Linkedin size={18} />
-              </a>
-
-              <a
-                href="mailto:your-email@example.com"
-                aria-label="Email"
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-slate-400 transition hover:border-indigo-400 hover:bg-indigo-500 hover:text-white"
-              >
-                <Mail size={18} />
-              </a>
+              </a> 
+            
             </div>
           </div>
 
